@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cars Array</title>
+</head>
+<body>
+
+<h2>Cars Array Exercise</h2>
+<p>Open the browser console (F12 or right-click &gt; Inspect &gt; Console) to see the output.</p>
+
+<script>
+// Define the array
+const cars = ["toyota", "honda", "mazda", "mitsubishi", "tesla", "lexus"];
+
+// Log first item
+console.log("First item:", cars[0]);
+
+// Log last item using length property
+console.log("Last item:", cars[cars.length - 1]);
+
+// Add mercedes-benz to the array and log it
+cars.push("mercedes-benz");
+console.log("Added item:", "mercedes-benz");
+
+// Loop through all items and log them
+for (let i = 0; i < cars.length; i++) {
+  console.log(cars[i]);
+}
+</script>
+
+</body>
+</html>
